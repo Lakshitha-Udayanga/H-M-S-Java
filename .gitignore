@@ -1,0 +1,29 @@
+# Build outputs
+target/
+build/
+dist/
+*.jar
+*.war
+*.class
+
+# Local runtime config & data
+config.properties
+data/
+logs/
+backups/
+exports/
+*.mv.db
+*.trace.db
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/private/
+
+# OS files
+.DS_Store
+Thumbs.db

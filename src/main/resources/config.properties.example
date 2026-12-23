@@ -1,0 +1,22 @@
+# SmartHMS Configuration Template
+# Copy this file to the project root as `config.properties` to customize database settings.
+
+# Database mode: AUTO (tries MySQL first, falls back gracefully to embedded H2), MYSQL, or H2
+db.mode=AUTO
+
+# MySQL 8 Settings
+db.mysql.url=jdbc:mysql://localhost:3306/smart_hms?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Colombo
+db.mysql.username=root
+db.mysql.password=
+
+# Embedded H2 Dev/Offline Mode Settings (MySQL compatibility mode)
+db.h2.url=jdbc:h2:./data/smart_hms_db;MODE=MySQL;DATABASE_TO_LOWER=TRUE;AUTO_SERVER=TRUE
+db.h2.username=sa
+db.h2.password=
+
+# Connection Pool
+db.pool.maxSize=10
+db.pool.minIdle=2
+
+# UI Defaults
+ui.defaultTheme=LIGHT
